@@ -4,6 +4,7 @@ Full-stack **React + Django** application that helps truck drivers choose the sa
 
 ## Table of Contents
 
+- [Demo Video](#demo-video)
 - [Features](#features)
 - [Architecture](#architecture)
 - [Request & Data Flow](#request--data-flow)
@@ -14,6 +15,16 @@ Full-stack **React + Django** application that helps truck drivers choose the sa
 - [Testing & Linting](#testing--linting)
 - [API Reference](#api-reference)
 - [Environment Variables & Deployment](#environment-variables--deployment)
+
+## Demo Video
+
+▶️ **[Watch the full project walkthrough (`spotter-demo.mp4`, 3m 28s)](./spotter-demo.mp4)**
+
+Narrated by **Anurag Kumar Singh** (AI Engineer & Open Source Developer), covering:
+- **Introduction & Architecture** — React 19 + Vite + Leaflet/Canvas frontend, Django REST API, Photon, Nominatim, OSRM, and Open-Meteo integration
+- **Live Walkthrough** — Trip inputs, sampling intervals (`10 / 25 / 50 mi`), fetching 3 live routes with ETA-based weather, and comparing ranked options
+- **Safety Engine** — Wind, rain, and snow thresholds, load-weight wind escalations, and safety-first ranking logic
+- **Checkpoints & 0–48h Heatmap** — Per-mile weather breakdown, missing-forecast flagging, and interactive corridor forecast timeline
 
 ## Features
 
