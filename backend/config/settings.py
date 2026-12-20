@@ -32,6 +32,9 @@ ALLOWED_HOSTS = [
     for h in os.environ.get('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1,[::1]').split(',')
     if h.strip()
 ]
+# Allow Vercel preview/prod domains unless explicitly configured.
+if os.environ.get('VERCEL') and 'DJANGO_ALLOWED_HOSTS' not in os.environ:
+    ALLOWED_HOSTS.append('.vercel.app')
 
 
 # Application definition
